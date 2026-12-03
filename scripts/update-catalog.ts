@@ -32,13 +32,13 @@ const PRICES: Update[] = [
   { slug: "minako-tomato-black-10x", priceCents: 2500 },
   { slug: "arbutin-3c3-extra-lotion", name: "Arbutin Night Cream Lotion", priceCents: 1950, replacePhoto: "arbutin-night-cream-lotion" },
   // Whitening Soap
-  { slug: "minako-tomato-soap", priceCents: 1000 },
+  { slug: "minako-tomato-soap", priceCents: 1100 },
   {
     slug: "rice-milk-soap",
-    priceCents: 300,
+    priceCents: 500,
     priceLabel: "From",
     variants: [
-      { name: "1 piece", priceCents: 300, stock: 20 },
+      { name: "1 piece", priceCents: 500, stock: 20 },
       { name: "4 pieces", priceCents: 1200, stock: 5 },
     ],
   },
@@ -52,6 +52,11 @@ const PRICES: Update[] = [
   { slug: "minako-apple-cider-vinegar", priceCents: 2304 },
   { slug: "c9-capsule", priceCents: 2000 },
   { slug: "c9-coffee-thin-gold", priceCents: 2200 },
+  // Price update from the client (Dec 2026)
+  { slug: "minako-tomato-body-scrub", priceCents: 2500 },
+  { slug: "minako-collagen-gluta-tomato-glow", priceCents: 2700 },
+  { slug: "minako-collagen-tripeptide", priceCents: 2500 },
+  { slug: "minako-duo-combo", priceCents: 4650 },
 ];
 
 const NEW_PRODUCTS = [
