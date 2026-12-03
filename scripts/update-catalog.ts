@@ -39,7 +39,7 @@ const PRICES: Update[] = [
     priceLabel: "From",
     variants: [
       { name: "1 piece", priceCents: 500, stock: 20 },
-      { name: "4 pieces", priceCents: 1200, stock: 5 },
+      { name: "4 pieces", priceCents: 2100, stock: 5 },
     ],
   },
   // Body Serum ("Minako Nano serum" = Minako Retinol Booster Serum, labelled Nano on the bottle)
